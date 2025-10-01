@@ -1,0 +1,14 @@
+{
+    "error": "Hata",
+    "no_records_found": "Kayıt bulunamadı",
+    "fill_all_fields": "Lütfen tüm alanları doldurun",
+    "failed_to_update": "Güncelleme başarısız oldu",
+    "failed_to_delete": "Silme başarısız oldu",
+    "failed_to_create": "Oluşturma başarısız oldu",
+    "used_by_destination": "Bu kayıt varış noktası tarafından kullanılıyor",
+    "username_required": "Kullanıcı adı gerekli",
+    "username_taken": "Kullanıcı adı alınmış",
+    "username_min_length": "Kullanıcı adı en az 3 karakter olmalıdır",
+    "failed": "İşlem başarısız oldu",
+    "bulk_save_failed": "Toplu kaydetme başarısız oldu"
+}

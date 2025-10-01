@@ -1,0 +1,18 @@
+{
+    "products": "Products",
+    "product": "Product",
+    "categories": "Categories",
+    "new_product": "New Product",
+    "select_category": "Select Category",
+    "price": "Price",
+    "discount": "Discount",
+    "featured": "Featured",
+    "new_category": "New Category",
+    "description": "Description",
+    "choose_image": "Choose Image",
+    "parent": "Parent",
+    "vehicles": "Our Vehicles",
+    "luggage": "Luggage",
+    "person": "Person",
+    "no_featured": "No featured products found."
+}

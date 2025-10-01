@@ -1,0 +1,14 @@
+{
+    "error": "Error",
+    "no_records_found": "No records found",
+    "fill_all_fields": "Please fill all fields",
+    "failed_to_update": "Update failed",
+    "failed_to_delete": "Delete failed",
+    "failed_to_create": "Create failed",
+    "used_by_destination": "This record is used by destination",
+    "username_required": "Username required",
+    "username_taken": "Username taken",
+    "username_min_length": "Username must be at least 3 characters",
+    "failed": "Operation failed",
+    "bulk_save_failed": "Bulk save failed"
+}

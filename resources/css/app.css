@@ -1,0 +1,136 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+@import "flowbite/src/themes/default.css";
+
+@plugin "flowbite/plugin";
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+@source "../../node_modules/flowbite";
+@source "../../node_modules/flowbite-datepicker";
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* define root colors */
+
+:root {
+    --color-main: #0080FF;
+    --color-secondary: #808D99;
+    --color-black2: #2B2F33;
+}
+
+@layer theme {
+    .dark {
+        --color-accent: var(--color-white);
+        --color-accent-content: var(--color-white);
+        --color-accent-foreground: var(--color-neutral-800);
+    }
+}
+
+@layer base {
+
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+    }
+}
+
+[data-flux-field]:not(ui-radio, ui-checkbox) {
+    @apply grid gap-2;
+}
+
+[data-flux-label] {
+    @apply !mb-0 !leading-tight;
+}
+
+input:focus[data-flux-control],
+textarea:focus[data-flux-control],
+select:focus[data-flux-control] {
+    @apply outline-hidden ring-2 ring-accent ring-offset-2 ring-offset-accent-foreground;
+}
+
+/* \[:where(&)\]:size-4 {
+    @apply size-4;
+} */
+
+
+/* landing page */
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+}
+
+.btn-colored-main {
+    background: var(--color-main);
+    color: var(--color-white);
+}
+.btn-colored-secondary {
+    background: var(--color-secondary);
+    color: var(--color-black);
+}
+
+.text-colored-main {
+    color: var(--color-main);
+}
+
+.text-colored-secondary {
+    color: var(--color-secondary);
+}
+
+.bg-colored-main {
+    background: var(--color-main);
+}
+
+.bg-colored-secondary {
+    background: var(--color-secondary);
+}
+
+.border-colored-main {
+    border-color: var(--color-main);
+}
+
+.border-colored-secondary {
+    border-color: var(--color-secondary);
+}
+
+.text-black2 {
+    color: var(--color-black2);
+}
+
+.bg-partner {
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    min-height: 300px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bg-partner.closer {
+    background-size: 900px !important;
+    background-position: center right !important
+}
+
+.gradient-shadow {
+    /* rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0.8) 80% */
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.8) 100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.text-shadow {
+    color: rgba(128, 141, 153, 1)
+}

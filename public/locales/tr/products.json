@@ -1,0 +1,18 @@
+{
+    "products": "Ürünler",
+    "product": "Ürün",
+    "categories": "Kategoriler",
+    "new_product": "Yeni Ürün",
+    "select_category": "Kategori seç",
+    "price": "Fiyat",
+    "discount": "İndirim",
+    "featured": "Öne Çıkan",
+    "new_category": "Yeni Kategori",
+    "description": "Açıklama",
+    "choose_image": "Resim seç",
+    "parent": "Üst",
+    "vehicles": "Araçlarımız",
+    "luggage": "Bagaj",
+    "person": "Kişi",
+    "no_featured": "Öne çıkan ürün bulunamadı."
+}

@@ -1,0 +1,11 @@
+{
+    "promo_codes": "Promo Codes",
+    "new": "New Promo Code",
+    "code": "Code",
+    "amount": "Amount Discount",
+    "percent": "Percent Discount",
+    "from": "Start",
+    "until": "End",
+    "single": "Single Use",
+    "limit": "Usage Limit"
+}

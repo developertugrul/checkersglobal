@@ -1,0 +1,70 @@
+{
+    "dashboard": "Kontrol Paneli",
+    "reservations": "Rezervasyonlar",
+    "reservation_text": "Bugüne ait rezervasyonlar",
+    "turnover": "Ciro",
+    "turnover_text": "Günlük, haftalık ve aylık genel ciro",
+    "notifications": "Bildirimler",
+    "notifications_text": "Bugünün bildirimleri",
+    "calendar": "Takvim",
+    "calendar_text": "Takvim ve yapılacaklar listesi",
+    "waiting_approval": "Onay Bekleyeniyor",
+    "waiting_approval_text": "Şuan kaydınız onay bekliyor, lütfen bekleyin. Bu süreçte bizimle iletişime geçebilirsiniz. Lütfen aşağıdaki iletişim şeçeneklerinden birini kullanın.",
+    "add_agency": "Acenta Ekle",
+    "agency_name": "Acenta Adı",
+    "referrer_code": "Referans kodu",
+    "create_agency": "Acenta Oluştur",
+    "update_agency": "Acenta Güncelle",
+    "create_agency_info": "Acenta Bilgileri Oluştur",
+    "update_agency_info": "Acenta Bilgileri Güncelle",
+    "agency_info_created": "Acenta bilgileri başarıyla oluşturuldu",
+    "agency_info_updated": "Acenta bilgileri başarıyla güncellendi",
+    "agency_logo": "Acenta Logosu",
+    "logo_help_text": "Logo yüklemek için dosya seçin (JPG, PNG, GIF, WEBP - Max 2MB)",
+    "email": "E-posta",
+    "email2": "İkinci E-posta",
+    "phone": "Telefon",
+    "phone2": "İkinci Telefon",
+    "address_information": "Adres Bilgileri",
+    "address_line_1": "Adres Satırı 1",
+    "address_line_2": "Adres Satırı 2",
+    "zip_code": "Posta Kodu",
+    "company_information": "Şirket Bilgileri",
+    "company_name": "Şirket Adı",
+    "tax_office": "Vergi Dairesi",
+    "tax_number": "Vergi Numarası",
+    "fax": "Faks",
+    "website": "Web Sitesi",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "timezone": "Saat Dilimi",
+    "uploading": "Yükleniyor...",
+    "success": "Başarılı",
+    "wallet_balance": "Cüzdan Bakiyesi",
+    "current_debt": "Güncel Borç",
+    "debt_limit": "Borç Limiti",
+    "actions": "İşlemler",
+    "date": "Tarih",
+    "type": "Tür",
+    "amount": "Tutar",
+    "currency": "Para Birimi",
+    "reservation": "Rezervasyon",
+    "description": "Açıklama"
+    ,"earned": "Kazanılan"
+    ,"pending": "Bekleyen"
+    ,"self_earned": "Kendi Komisyonları"
+    ,"agency_name": "Acenta"
+    ,"referral_code": "Referans Kodu"
+    ,"commission_rate": "Komisyon %"
+    ,"status": "Durum"
+    ,"active": "Aktif"
+    ,"passive": "Pasif"
+    ,"all": "Tümü"
+    ,"from": "Başlangıç"
+    ,"to": "Bitiş"
+    ,"commissions": "Komisyonlar"
+    ,"source": "Kaynak"
+    ,"rate": "Oran"
+    ,"self": "Kendi"
+    ,"referral": "Referans"
+}

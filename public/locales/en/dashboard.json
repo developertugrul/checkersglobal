@@ -1,0 +1,70 @@
+{
+    "dashboard": "Dashboard",
+    "reservations": "Reservations",
+    "reservation_text": "Today's reservations",
+    "turnover": "Turnover",
+    "turnover_text": "Daily, weekly and monthly total turnover",
+    "notifications": "Notifications",
+    "notifications_text": "Today's notifications",
+    "calendar": "Calendar",
+    "calendar_text": "Calendar and to-do list",
+    "waiting_approval": "Waiting for Approval",
+    "waiting_approval_text": "Your registration is currently pending approval, please wait. You can contact us during this process. Please use one of the contact options below.",
+    "add_agency": "Add Agency",
+    "agency_name": "Agency Name",
+    "referrer_code": "Referral Code",
+    "create_agency": "Create Agency",
+    "update_agency": "Update Agency",
+    "create_agency_info": "Create Agency Info",
+    "update_agency_info": "Update Agency Info",
+    "agency_info_created": "Agency info created successfully",
+    "agency_info_updated": "Agency info updated successfully",
+    "agency_logo": "Agency Logo",
+    "logo_help_text": "Select a file to upload the logo (JPG, PNG, GIF, WEBP - Max 2MB)",
+    "email": "Email",
+    "email2": "Second Email",
+    "phone": "Phone",
+    "phone2": "Second Phone",
+    "address_information": "Address Information",
+    "address_line_1": "Address Line 1",
+    "address_line_2": "Address Line 2",
+    "zip_code": "Zip Code",
+    "company_information": "Company Information",
+    "company_name": "Company Name",
+    "tax_office": "Tax Office",
+    "tax_number": "Tax Number",
+    "fax": "Fax",
+    "website": "Website",
+    "settings": "Settings",
+    "language": "Language",
+    "timezone": "Timezone",
+    "uploading": "Uploading...",
+    "success": "Success",
+    "wallet_balance": "Wallet Balance",
+    "current_debt": "Current Debt",
+    "debt_limit": "Debt Limit",
+    "actions": "Actions",
+    "date": "Date",
+    "type": "Type",
+    "amount": "Amount",
+    "currency": "Currency",
+    "reservation": "Reservation",
+    "description": "Description"
+    ,"earned": "Earned"
+    ,"pending": "Pending"
+    ,"self_earned": "Own Commissions"
+    ,"agency_label": "Agency"
+    ,"referral_code": "Referral Code"
+    ,"commission_rate": "Commission %"
+    ,"status": "Status"
+    ,"active": "Active"
+    ,"passive": "Passive"
+    ,"all": "All"
+    ,"from": "From"
+    ,"to": "To"
+    ,"commissions": "Commissions"
+    ,"source": "Source"
+    ,"rate": "Rate"
+    ,"self": "Self"
+    ,"referral": "Referral"
+}

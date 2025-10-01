@@ -1,0 +1,18 @@
+{
+    "products": "Продукты",
+    "product": "Продукт",
+    "categories": "Категории",
+    "new_product": "Новый продукт",
+    "select_category": "Выберите категорию",
+    "price": "Цена",
+    "discount": "Скидка",
+    "featured": "Избранное",
+    "new_category": "Новая категория",
+    "description": "Описание",
+    "choose_image": "Выбрать изображение",
+    "parent": "Родитель",
+    "vehicles": "Наши автомобили",
+    "luggage": "Багаж",
+    "person": "Человек",
+    "no_featured": "Избранных продуктов не найдено."
+}
